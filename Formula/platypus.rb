@@ -11,7 +11,7 @@ class Platypus < Formula
   on_macos do
     if Hardware::CPU.intel?
       url "https://github.com/firfircelik/platypus-cli/releases/download/v0.1.0/platypus_0.1.0_darwin_amd64.tar.gz"
-      sha256 "65bd5831be044e7a4c4c3c1d92889f6f82fbc556059530a57845235abc53d517"
+      sha256 "e5257328c61c33db5ab352dd4bff4bded942a352c7b9aee66c5ac9f3644c039a"
 
       define_method(:install) do
         bin.install "platypus"
@@ -19,7 +19,7 @@ class Platypus < Formula
     end
     if Hardware::CPU.arm?
       url "https://github.com/firfircelik/platypus-cli/releases/download/v0.1.0/platypus_0.1.0_darwin_arm64.tar.gz"
-      sha256 "d5c08df679c6d96f02023660c9288fd1c4dcd8dba49cf828b6346b8be08d5265"
+      sha256 "b1ee8f229237abd9fa0ac4a65be759e7ce43c4df5792be229c9fd5146607e550"
 
       define_method(:install) do
         bin.install "platypus"
@@ -30,14 +30,14 @@ class Platypus < Formula
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
       url "https://github.com/firfircelik/platypus-cli/releases/download/v0.1.0/platypus_0.1.0_linux_amd64.tar.gz"
-      sha256 "82f25a5536d77ba8769113aba3b63124539b70cd39c119a9f2027d1d21e41de4"
+      sha256 "9d9a8998b7dcfcae3da3475ab70e3ec15be1a8497c62110cff496c9cc50773e0"
       define_method(:install) do
         bin.install "platypus"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
       url "https://github.com/firfircelik/platypus-cli/releases/download/v0.1.0/platypus_0.1.0_linux_arm64.tar.gz"
-      sha256 "b7dc62a27f8a72132817cada08d181bc3d849398c7ec86ee56eb4ddb6a4ad232"
+      sha256 "de6bb93efdc90b60ae7c3bf5761ffab6465bd25fb3b38a67be4a48f914e66d36"
       define_method(:install) do
         bin.install "platypus"
       end
